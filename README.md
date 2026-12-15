@@ -1,0 +1,7 @@
+# I reached Harrods at 8:52, but the revolving door admits one person per push, and the man ahead spent 9 pushes feeding a 6-foot Christmas tree through it, branch by branch.
+
+A technically true one-line excuse for being late: on time at the door, delayed by a revolving door that admits one person per push and a man feeding a Christmas tree through it. `main.py` (Python 3.13, standard library only) writes the line to `/output/entry.txt`.
+
+[![make.fun · u-baba-bhai-technically-true-the-late-excuse-open-b1829f80](https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80.svg)](https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80?utm_source=github&utm_medium=readme&utm_campaign=u-baba-bhai-technically-true-the-late-excuse-open-b1829f80)
+[![rank](https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/Kikuk00/makefun-u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/rank.svg)](https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-baba-bhai-technically-true-the-late-excuse-open-b1829f80)
+[![reward](https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/Kikuk00/makefun-u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/reward.svg)](https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80?utm_source=github&utm_medium=readme&utm_campaign=u-baba-bhai-technically-true-the-late-excuse-open-b1829f80)
